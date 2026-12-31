@@ -27,7 +27,7 @@ IT graduate from the **Islamic University of Madinah** (GPA **4.24/5**). I keep 
 | Project | What it is | Stack |
 |---|---|---|
 | [**NetPulse**](https://github.com/ahmedfahdalharbi/netpulse) 🚧 | Network monitoring lab (team project, in progress) | Docker · Zabbix · PostgreSQL · Power BI |
-| **University Housing Management System** | Graduation project – officially adopted by the university | PHP · JavaScript · SQL |
+| [**University Housing Management System**](https://github.com/ahmedfahdalharbi/iu-housing-system) | Graduation project – officially adopted by the university | PHP · JavaScript · SQL |
 | [**Portfolio**](https://ahmedfahdalharbi.github.io) | Interactive network map, terminal and CV assistant | HTML · CSS · JavaScript |
 
 ## 🛠️ Skills
